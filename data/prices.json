@@ -1,0 +1,127 @@
+{
+  "P001": {
+    "merchant_a": {"price": 1299, "coupon": "SAVE10", "coupon_discount": 130, "cashback": 0},
+    "merchant_b": {"price": 1199, "coupon": null, "coupon_discount": 0, "cashback": 60},
+    "merchant_c": {"price": 1399, "coupon": "FLAT200", "coupon_discount": 200, "cashback": 0}
+  },
+  "P002": {
+    "merchant_a": {"price": 1599, "coupon": null, "coupon_discount": 0, "cashback": 80},
+    "merchant_b": {"price": 1499, "coupon": "EXTRA10", "coupon_discount": 150, "cashback": 0},
+    "merchant_c": {"price": 1699, "coupon": "SAVE5", "coupon_discount": 85, "cashback": 0}
+  },
+  "P003": {
+    "merchant_a": {"price": 2499, "coupon": "FLAT500", "coupon_discount": 500, "cashback": 0},
+    "merchant_b": {"price": 2399, "coupon": null, "coupon_discount": 0, "cashback": 120},
+    "merchant_c": {"price": 2599, "coupon": "SAVE20", "coupon_discount": 260, "cashback": 50}
+  },
+  "P004": {
+    "merchant_a": {"price": 2499, "coupon": null, "coupon_discount": 0, "cashback": 125},
+    "merchant_b": {"price": 2299, "coupon": "EXTRA15", "coupon_discount": 230, "cashback": 0},
+    "merchant_c": {"price": 2599, "coupon": "FLAT300", "coupon_discount": 300, "cashback": 0}
+  },
+  "P005": {
+    "merchant_a": {"price": 799, "coupon": "SAVE5", "coupon_discount": 40, "cashback": 0},
+    "merchant_b": {"price": 749, "coupon": null, "coupon_discount": 0, "cashback": 30},
+    "merchant_c": {"price": 899, "coupon": "FLAT100", "coupon_discount": 100, "cashback": 0}
+  },
+  "P006": {
+    "merchant_a": {"price": 649, "coupon": null, "coupon_discount": 0, "cashback": 25},
+    "merchant_b": {"price": 599, "coupon": "SAVE10", "coupon_discount": 60, "cashback": 0},
+    "merchant_c": {"price": 699, "coupon": "EXTRA5", "coupon_discount": 35, "cashback": 15}
+  },
+  "P007": {
+    "merchant_a": {"price": 1899, "coupon": "FLAT300", "coupon_discount": 300, "cashback": 0},
+    "merchant_b": {"price": 1749, "coupon": null, "coupon_discount": 0, "cashback": 85},
+    "merchant_c": {"price": 1999, "coupon": "SAVE15", "coupon_discount": 200, "cashback": 0}
+  },
+  "P008": {
+    "merchant_a": {"price": 3499, "coupon": null, "coupon_discount": 0, "cashback": 175},
+    "merchant_b": {"price": 3299, "coupon": "FLAT800", "coupon_discount": 800, "cashback": 0},
+    "merchant_c": {"price": 3699, "coupon": "SAVE25", "coupon_discount": 400, "cashback": 100}
+  },
+  "P009": {
+    "merchant_a": {"price": 3999, "coupon": "FLAT1000", "coupon_discount": 1000, "cashback": 0},
+    "merchant_b": {"price": 3699, "coupon": null, "coupon_discount": 0, "cashback": 180},
+    "merchant_c": {"price": 4199, "coupon": "SAVE30", "coupon_discount": 600, "cashback": 0}
+  },
+  "P010": {
+    "merchant_a": {"price": 1299, "coupon": null, "coupon_discount": 0, "cashback": 65},
+    "merchant_b": {"price": 1199, "coupon": "SAVE10", "coupon_discount": 120, "cashback": 0},
+    "merchant_c": {"price": 1399, "coupon": "FLAT150", "coupon_discount": 150, "cashback": 0}
+  },
+  "P011": {
+    "merchant_a": {"price": 1799, "coupon": "SAVE15", "coupon_discount": 180, "cashback": 0},
+    "merchant_b": {"price": 1649, "coupon": null, "coupon_discount": 0, "cashback": 80},
+    "merchant_c": {"price": 1899, "coupon": "FLAT250", "coupon_discount": 250, "cashback": 0}
+  },
+  "P012": {
+    "merchant_a": {"price": 3299, "coupon": "FLAT800", "coupon_discount": 800, "cashback": 0},
+    "merchant_b": {"price": 3099, "coupon": null, "coupon_discount": 0, "cashback": 155},
+    "merchant_c": {"price": 3499, "coupon": "SAVE25", "coupon_discount": 350, "cashback": 100}
+  },
+  "P013": {
+    "merchant_a": {"price": 1899, "coupon": null, "coupon_discount": 0, "cashback": 95},
+    "merchant_b": {"price": 1749, "coupon": "SAVE15", "coupon_discount": 175, "cashback": 0},
+    "merchant_c": {"price": 1999, "coupon": "FLAT250", "coupon_discount": 250, "cashback": 0}
+  },
+  "P014": {
+    "merchant_a": {"price": 1499, "coupon": "FLAT200", "coupon_discount": 200, "cashback": 0},
+    "merchant_b": {"price": 1399, "coupon": null, "coupon_discount": 0, "cashback": 70},
+    "merchant_c": {"price": 1599, "coupon": "SAVE10", "coupon_discount": 160, "cashback": 0}
+  },
+  "P015": {
+    "merchant_a": {"price": 1299, "coupon": null, "coupon_discount": 0, "cashback": 65},
+    "merchant_b": {"price": 1199, "coupon": "SAVE10", "coupon_discount": 120, "cashback": 0},
+    "merchant_c": {"price": 1399, "coupon": "FLAT150", "coupon_discount": 150, "cashback": 0}
+  },
+  "P016": {
+    "merchant_a": {"price": 2199, "coupon": "FLAT400", "coupon_discount": 400, "cashback": 0},
+    "merchant_b": {"price": 2049, "coupon": null, "coupon_discount": 0, "cashback": 100},
+    "merchant_c": {"price": 2299, "coupon": "SAVE20", "coupon_discount": 230, "cashback": 0}
+  },
+  "P017": {
+    "merchant_a": {"price": 899, "coupon": null, "coupon_discount": 0, "cashback": 45},
+    "merchant_b": {"price": 799, "coupon": "SAVE5", "coupon_discount": 80, "cashback": 0},
+    "merchant_c": {"price": 949, "coupon": "FLAT100", "coupon_discount": 100, "cashback": 0}
+  },
+  "P018": {
+    "merchant_a": {"price": 1199, "coupon": "SAVE8", "coupon_discount": 96, "cashback": 0},
+    "merchant_b": {"price": 1099, "coupon": null, "coupon_discount": 0, "cashback": 55},
+    "merchant_c": {"price": 1299, "coupon": "FLAT150", "coupon_discount": 150, "cashback": 0}
+  },
+  "P019": {
+    "merchant_a": {"price": 599, "coupon": null, "coupon_discount": 0, "cashback": 30},
+    "merchant_b": {"price": 549, "coupon": "SAVE5", "coupon_discount": 55, "cashback": 0},
+    "merchant_c": {"price": 699, "coupon": "FLAT75", "coupon_discount": 75, "cashback": 0}
+  },
+  "P020": {
+    "merchant_a": {"price": 499, "coupon": "FLAT50", "coupon_discount": 50, "cashback": 0},
+    "merchant_b": {"price": 449, "coupon": null, "coupon_discount": 0, "cashback": 22},
+    "merchant_c": {"price": 549, "coupon": "SAVE5", "coupon_discount": 55, "cashback": 0}
+  },
+  "P021": {
+    "merchant_a": {"price": 1099, "coupon": null, "coupon_discount": 0, "cashback": 55},
+    "merchant_b": {"price": 999, "coupon": "SAVE10", "coupon_discount": 100, "cashback": 0},
+    "merchant_c": {"price": 1199, "coupon": "FLAT150", "coupon_discount": 150, "cashback": 0}
+  },
+  "P022": {
+    "merchant_a": {"price": 799, "coupon": "SAVE5", "coupon_discount": 80, "cashback": 0},
+    "merchant_b": {"price": 729, "coupon": null, "coupon_discount": 0, "cashback": 36},
+    "merchant_c": {"price": 899, "coupon": "FLAT100", "coupon_discount": 100, "cashback": 0}
+  },
+  "P023": {
+    "merchant_a": {"price": 999, "coupon": null, "coupon_discount": 0, "cashback": 50},
+    "merchant_b": {"price": 899, "coupon": "SAVE10", "coupon_discount": 90, "cashback": 0},
+    "merchant_c": {"price": 1099, "coupon": "FLAT100", "coupon_discount": 100, "cashback": 0}
+  },
+  "P024": {
+    "merchant_a": {"price": 399, "coupon": "FLAT50", "coupon_discount": 50, "cashback": 0},
+    "merchant_b": {"price": 349, "coupon": null, "coupon_discount": 0, "cashback": 17},
+    "merchant_c": {"price": 449, "coupon": "SAVE5", "coupon_discount": 45, "cashback": 0}
+  },
+  "P025": {
+    "merchant_a": {"price": 1599, "coupon": null, "coupon_discount": 0, "cashback": 80},
+    "merchant_b": {"price": 1449, "coupon": "SAVE15", "coupon_discount": 145, "cashback": 0},
+    "merchant_c": {"price": 1699, "coupon": "FLAT250", "coupon_discount": 250, "cashback": 0}
+  }
+}

@@ -1,0 +1,221 @@
+/* CurateAI - Instagram DM Style CSS */
+
+:root {
+    --primary: #667eea;
+    --secondary: #764ba2;
+    --dark: #000;
+    --light: #fff;
+    --gray-1: #262626;
+    --gray-2: #404040;
+    --gray-3: #a0a0a0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--dark);
+    color: var(--light);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid var(--gray-1);
+}
+
+.header h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.header p {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.8);
+    margin-top: 5px;
+}
+
+.chat-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.message {
+    display: flex;
+    margin-bottom: 12px;
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.user-msg {
+    justify-content: flex-end;
+}
+
+.user-msg .text {
+    background-color: var(--primary);
+    color: var(--light);
+    max-width: 70%;
+    border-radius: 18px;
+    padding: 12px 16px;
+}
+
+.bot-msg {
+    justify-content: flex-start;
+}
+
+.bot-msg .text {
+    background-color: var(--gray-1);
+    color: var(--light);
+    max-width: 70%;
+    border-radius: 18px;
+    padding: 12px 16px;
+    border: 1px solid var(--gray-2);
+}
+
+.product-card {
+    background: var(--gray-1);
+    border: 1px solid var(--gray-2);
+    border-radius: 8px;
+    padding: 12px;
+    margin: 8px 0;
+    font-size: 13px;
+}
+
+.product-name {
+    font-weight: 600;
+    color: var(--light);
+    margin-bottom: 4px;
+}
+
+.product-price {
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 16px;
+    margin: 4px 0;
+}
+
+.product-category {
+    color: var(--gray-3);
+    font-size: 11px;
+    text-transform: capitalize;
+}
+
+.input-area {
+    border-top: 1px solid var(--gray-1);
+    padding: 16px;
+    display: flex;
+    gap: 8px;
+}
+
+.input-area input {
+    flex: 1;
+    background-color: var(--gray-1);
+    color: var(--light);
+    border: 1px solid var(--gray-2);
+    border-radius: 20px;
+    padding: 12px 16px;
+    font-size: 14px;
+    outline: none;
+}
+
+.input-area input:focus {
+    border-color: var(--primary);
+}
+
+.input-area button {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    color: var(--light);
+    border: none;
+    border-radius: 20px;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    transition: opacity 0.2s;
+}
+
+.input-area button:hover {
+    opacity: 0.9;
+}
+
+.sidebar {
+    width: 240px;
+    background-color: var(--dark);
+    border-right: 1px solid var(--gray-1);
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.sidebar h3 {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: var(--light);
+}
+
+.handle-btn {
+    display: block;
+    width: 100%;
+    background-color: var(--gray-1);
+    color: var(--light);
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background 0.2s;
+}
+
+.handle-btn:hover {
+    background-color: var(--gray-2);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--gray-2);
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--gray-3);
+}

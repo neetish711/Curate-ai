@@ -1,0 +1,26 @@
+product_id,name,brand,category,price,original_price,image_url,description,tags,merchant
+P001,Floral Anarkali Kurta,Libas,ethnic wear,1299,1799,https://placehold.co/300x400/f5e6d3/333?text=Anarkali,Elegant floral print anarkali kurta perfect for festive occasions,floral kurta anarkali ethnic festive churidar,merchant_a
+P002,Straight Fit Jeans,HM,western wear,1599,2199,https://placehold.co/300x400/d3e8f5/333?text=Jeans,Classic straight fit jeans in dark wash denim,jeans denim western casual straight fit dark wash,merchant_b
+P003,Embroidered Saree,Biba,ethnic wear,2499,3299,https://placehold.co/300x400/ffe6cc/333?text=Saree,Traditional embroidered saree with zari work,saree embroidered ethnic traditional zari,merchant_c
+P004,White Sneakers,Puma,footwear,2499,3299,https://placehold.co/300x400/f0f0f0/333?text=Sneakers,Comfortable white sneakers for all-day wear,sneakers white casual footwear comfort,merchant_a
+P005,Gold Hoop Earrings,Nykaa Fashion,accessories,799,1099,https://placehold.co/300x400/ffd700/333?text=Earrings,Elegant gold hoop earrings for any occasion,earrings gold accessories jewelry,merchant_b
+P006,Printed T-Shirt,W for Woman,casual wear,649,899,https://placehold.co/300x400/ff69b4/333?text=TShirt,Colorful printed t-shirt for casual days,tshirt casual printed women colorful,merchant_a
+P007,Palazzo Pants,Fabindia,ethnic wear,1899,2599,https://placehold.co/300x400/cc99ff/333?text=Palazzo,Comfortable palazzo pants in traditional print,palazzo pants ethnic comfortable traditional,merchant_c
+P008,Black Blazer,Zara India,western wear,3499,4699,https://placehold.co/300x400/1a1a1a/333?text=Blazer,Sophisticated black blazer for professional look,blazer black western professional formal,merchant_b
+P009,Running Shoes,Adidas,footwear,3999,5299,https://placehold.co/300x400/000000/333?text=Shoes,High-performance running shoes with cushioning,running shoes athletic footwear performance,merchant_a
+P010,Beaded Necklace,Libas,accessories,1299,1799,https://placehold.co/300x400/ffb6c1/333?text=Necklace,Colorful beaded necklace with traditional design,necklace beaded accessories ethnic jewelry,merchant_c
+P011,Summer Dress,HM,western wear,1799,2399,https://placehold.co/300x400/ffccff/333?text=Dress,Light and breathable summer dress in floral print,dress summer casual floral print,merchant_b
+P012,Lehenga Choli,Biba,ethnic wear,3299,4499,https://placehold.co/300x400/ff99cc/333?text=Lehenga,Beautiful lehenga choli set for special occasions,lehenga choli ethnic special occasion festive,merchant_a
+P013,Loafers,Puma,footwear,1899,2599,https://placehold.co/300x400/8b4513/333?text=Loafers,Comfortable loafers in brown leather,loafers casual footwear leather brown,merchant_b
+P014,Sunglasses,Nykaa Fashion,accessories,1499,1999,https://placehold.co/300x400/333333/333?text=Sunglasses,Trendy sunglasses with UV protection,sunglasses uv protection accessories eyewear,merchant_a
+P015,Sweater,W for Woman,casual wear,1299,1799,https://placehold.co/300x400/ff9999/333?text=Sweater,Cozy wool sweater perfect for winters,sweater casual comfortable winter warm,merchant_c
+P016,Printed Saree,Fabindia,ethnic wear,2199,2999,https://placehold.co/300x400/99ccff/333?text=Saree,Hand-printed saree with natural dyes,saree printed ethnic handmade natural,merchant_b
+P017,Shorts,Zara India,western wear,899,1199,https://placehold.co/300x400/ccff99/333?text=Shorts,Stylish denim shorts for casual wear,shorts casual denim western,merchant_a
+P018,Canvas Shoes,Adidas,footwear,1199,1599,https://placehold.co/300x400/ff6600/333?text=Canvas,Canvas shoes in trendy colors,shoes canvas casual footwear,merchant_b
+P019,Bangles Set,Libas,accessories,599,799,https://placehold.co/300x400/ff00ff/333?text=Bangles,Traditional bangles set in vibrant colors,bangles ethnic accessories traditional jewelry,merchant_c
+P020,Tank Top,HM,casual wear,499,699,https://placehold.co/300x400/99ff99/333?text=Tank,Lightweight tank top for summer wear,tank top casual summer lightweight,merchant_a
+P021,Embroidered Dupatta,Biba,ethnic wear,1099,1499,https://placehold.co/300x400/ffcc99/333?text=Dupatta,Embroidered dupatta with traditional border,dupatta embroidered ethnic accessories border,merchant_b
+P022,Jegging,W for Woman,casual wear,799,1099,https://placehold.co/300x400/ff6699/333?text=Jegging,Comfortable jegging for casual days,jegging casual comfortable stretch,merchant_a
+P023,Sandals,Puma,footwear,999,1399,https://placehold.co/300x400/cc9966/333?text=Sandals,Comfortable sandals for everyday wear,sandals casual footwear comfortable,merchant_c
+P024,Hair Clips,Nykaa Fashion,accessories,399,599,https://placehold.co/300x400/ffff99/333?text=Clips,Trendy hair clips set with multiple designs,hair clips accessories jewelry,merchant_a
+P025,Ethnic Jacket,Fabindia,ethnic wear,1599,2199,https://placehold.co/300x400/cc99cc/333?text=Jacket,Ethnic jackets with traditional embroidery,jacket ethnic embroidered traditional,merchant_b

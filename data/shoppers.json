@@ -1,0 +1,62 @@
+[
+  {
+    "social_handle": "priya_styles",
+    "name": "Priya Sharma",
+    "loyalty_tier": "Gold",
+    "reward_balance": 850,
+    "last_order_days": 12,
+    "top_category": "ethnic wear",
+    "rto_count": 0,
+    "phone_last4": "7823"
+  },
+  {
+    "social_handle": "rohan_fits",
+    "name": "Rohan Mehta",
+    "loyalty_tier": "Silver",
+    "reward_balance": 320,
+    "last_order_days": 45,
+    "top_category": "casual wear",
+    "rto_count": 1,
+    "phone_last4": "4412"
+  },
+  {
+    "social_handle": "meera_looks",
+    "name": "Meera Iyer",
+    "loyalty_tier": "Platinum",
+    "reward_balance": 2100,
+    "last_order_days": 3,
+    "top_category": "western wear",
+    "rto_count": 0,
+    "phone_last4": "9901"
+  },
+  {
+    "social_handle": "dev_casual",
+    "name": "Dev Kapoor",
+    "loyalty_tier": "Silver",
+    "reward_balance": 150,
+    "last_order_days": 90,
+    "top_category": "casual wear",
+    "rto_count": 3,
+    "phone_last4": "3356"
+  },
+  {
+    "social_handle": "ananya_chic",
+    "name": "Ananya Singh",
+    "loyalty_tier": "Gold",
+    "reward_balance": 670,
+    "last_order_days": 20,
+    "top_category": "accessories",
+    "rto_count": 0,
+    "phone_last4": "8821"
+  },
+  {
+    "social_handle": "karan_style",
+    "name": "Karan Bhatia",
+    "loyalty_tier": "Silver",
+    "reward_balance": 480,
+    "last_order_days": 30,
+    "top_category": "footwear",
+    "rto_count": 2,
+    "phone_last4": "6634"
+  }
+]
