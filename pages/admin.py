@@ -116,13 +116,12 @@ def manage_api_keys():
                 if api_key and api_key != "••••••••":
                     if st.button(f"Save Key for {provider}", key=f"save_{provider}"):
                         set_api_key(provider, api_key)
-                        st.success(f"✓ API key saved for {provider}")
+                        st.success(f"API key saved for {provider}")
                         st.rerun()
             
             with col2:
-                st.write("")  # Spacing
                 st.write("")
-                # Enable/Disable toggle
+                st.write("")
                 is_enabled = info["enabled"]
                 
                 if is_enabled:
@@ -136,20 +135,18 @@ def manage_api_keys():
                         st.success(f"Provider {provider} enabled")
                         st.rerun()
             
-            # Display status
             col1, col2, col3 = st.columns(3)
             
             with col1:
                 status = "ENABLED" if info["enabled"] else "DISABLED"
                 status_class = "status-enabled" if info["enabled"] else "status-disabled"
-                st.markdown(f`<span class="status-badge {status_class}">{status}</span>`, unsafe_allow_html=True)
+                st.markdown(f"<span class=\"status-badge {status_class}\">{status}</span>", unsafe_allow_html=True)
             
             with col2:
-                has_key = "✓ Configured" if info["has_api_key"] else "✗ Not Configured"
+                has_key = "Configured" if info["has_api_key"] else "Not Configured"
                 key_class = "status-ok" if info["has_api_key"] else "status-disabled"
-                st.markdown(f`<span class="status-badge {key_class}">{has_key}</span>`, unsafe_allow_html=True)
+                st.markdown(f"<span class=\"status-badge {key_class}\">{has_key}</span>", unsafe_allow_html=True)
             
-            # Model selection
             if info["models"]:
                 current_model = info["active_model"]
                 selected_model = st.selectbox(
@@ -185,7 +182,7 @@ def test_connections():
     with col2:
         st.write("")
         st.write("")
-        if st.button("🔗 Test Connection", key="test_conn"):
+        if st.button("Test Connection", key="test_conn"):
             with st.spinner(f"Testing {get_provider_info(selected_provider)['name']}..."):
                 success, message = LLMAdapter.test_provider_connection(selected_provider)
                 
@@ -205,7 +202,6 @@ def active_provider_settings():
     providers = list_all_providers()
     current_active = config.get("active_provider", "claude")
     
-    # Provider selector
     selected_provider = st.selectbox(
         "Select Active Provider",
         options=providers,
@@ -216,10 +212,9 @@ def active_provider_settings():
     
     if selected_provider != current_active:
         set_active_provider(selected_provider)
-        st.success(f"✓ Active provider changed to {get_provider_info(selected_provider)['name']}")
+        st.success(f"Active provider changed to {get_provider_info(selected_provider)['name']}")
         st.rerun()
     
-    # Display current active provider info
     info = get_provider_info(selected_provider)
     
     col1, col2, col3 = st.columns(3)
@@ -231,7 +226,7 @@ def active_provider_settings():
         st.metric("Active Model", info["active_model"])
     
     with col3:
-        status = "✓ Ready" if info["has_api_key"] and info["enabled"] else "✗ Not Ready"
+        status = "Ready" if info["has_api_key"] and info["enabled"] else "Not Ready"
         st.metric("Status", status)
     
     st.divider()
@@ -308,7 +303,7 @@ def system_settings():
     col1, col2 = st.columns(2)
     
     with col1:
-        if st.button("📊 Export Configuration"):
+        if st.button("Export Configuration"):
             config = get_all_config()
             st.json(config)
             st.download_button(
@@ -319,10 +314,10 @@ def system_settings():
             )
     
     with col2:
-        if st.button("🔄 Reset to Defaults"):
+        if st.button("Reset to Defaults"):
             if st.checkbox("Confirm reset to defaults"):
                 reset_config()
-                st.success("✓ Configuration reset to defaults")
+                st.success("Configuration reset to defaults")
                 st.rerun()
     
     st.divider()
@@ -332,7 +327,6 @@ def main():
     """Main admin dashboard."""
     display_header()
     
-    # Tabs for different sections
     tab1, tab2, tab3, tab4, tab5 = st.tabs([
         "Status",
         "API Keys",
@@ -344,7 +338,6 @@ def main():
     with tab1:
         display_provider_status()
         
-        # Quick status overview
         st.subheader("📋 Provider Details")
         providers = list_all_providers()
         
@@ -353,8 +346,8 @@ def main():
             info = get_provider_info(provider)
             status_data.append({
                 "Provider": info["name"],
-                "Enabled": "✓" if info["enabled"] else "✗",
-                "API Key": "✓" if info["has_api_key"] else "✗",
+                "Enabled": "Yes" if info["enabled"] else "No",
+                "API Key": "Yes" if info["has_api_key"] else "No",
                 "Model": info["active_model"],
             })
         
@@ -373,9 +366,8 @@ def main():
         provider_templates()
         system_settings()
     
-    # Sidebar
     with st.sidebar:
-        st.markdown("### ℹ️ About")
+        st.markdown("### About")
         st.info("""
         **CurateAI Admin Panel**
         
@@ -390,8 +382,8 @@ def main():
         
         st.divider()
         
-        if st.button("← Back to Chat"):
-            st.switch_page("pages/app.py" if st.secrets.get("ENVIRONMENT") != "production" else "app.py")
+        if st.button("Back to Chat"):
+            st.switch_page("app.py")
 
 
 if __name__ == "__main__":

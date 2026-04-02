@@ -24,7 +24,10 @@ except ImportError:
     openai = None
 
 try:
-    import google.generativeai
+    import warnings
+    with warnings.catch_warnings():
+        warnings.filterwarnings("ignore", category=FutureWarning)
+        import google.generativeai
 except ImportError:
     google = None
 

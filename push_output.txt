@@ -1,0 +1,12 @@
+Pushing to GitHub...
+branch 'main' set up to track 'origin/main'.
+
+Push completed successfully
+Commit: 1c27bc16d8811b96ee81f99deacbc142bdb0cc5c
+Author: neetish711
+Message: Add production-grade multi-agent architecture: Router Agent + 5 Specialists, Prompt Manager, Memory System, Admin Panel
+View at: https://github.com/neetish711/Curate-ai
+This might be because:
+- Authentication required: Create a Personal Access Token
+- Network issue: Check your internet connection
+- Branch protection: Repository requires review
